@@ -6,14 +6,14 @@ A free desktop launcher for Minecraft: Java Edition on Windows, macOS and Linux.
 
 ## Status
 
-In development. There is no public release yet. Signing in from the launcher is not available yet: it needs approval from Mojang. Until then, Lisek hands your modded profile to the official Minecraft Launcher, which signs you in and starts the game. Installers will appear in [Releases](https://github.com/LisiastyCWKS/lisek-launcher-releases/releases).
+In development. The first release, 0.2.0, is available for Windows 10 and 11 (64-bit). macOS and Linux builds are not available yet. Signing in from the launcher is not available yet: it needs approval from Mojang. Until then, Lisek hands your modded profile to the official Minecraft Launcher, which signs you in and starts the game. Download the installer from [Releases](https://github.com/LisiastyCWKS/lisek-launcher-releases/releases).
 
 ## Features
 
 - Separate profiles for Vanilla, Fabric, Forge, NeoForge and Quilt
 - Mods, modpacks, resource packs and shaders from Modrinth and CurseForge
 - Automatic Java setup, world backups and readable crash reports
-- A tool that finds which mod breaks the game
+- A tool that finds which mod breaks the game (available once sign-in works)
 - An in-game HUD mod for Fabric
 
 ## Accounts and privacy
@@ -34,4 +34,4 @@ Lisek Launcher is made by [LisiastyCWKS](https://github.com/LisiastyCWKS), who i
 
 ## Po polsku
 
-Lisek Launcher to darmowy, nieoficjalny launcher do Minecrafta: Java Edition. Jest w trakcie tworzenia, a instalatory pojawią się w zakładce Releases. Do gry potrzebne jest własne konto Microsoft z kupioną grą. Na razie grasz przez oficjalny launcher Minecraft, bo logowanie w Lisku czeka na przygotowanie i zgodę Mojangu.
+Lisek Launcher to darmowy, nieoficjalny launcher do Minecrafta: Java Edition. Pierwszą wersję, na Windows 10 i 11, pobierzesz z zakładki Releases. Wersje na macOS i Linux są w przygotowaniu. Do gry potrzebne jest własne konto Microsoft z kupioną grą. Na razie grasz przez oficjalny launcher Minecraft, bo logowanie w Lisku czeka na przygotowanie i zgodę Mojangu.
